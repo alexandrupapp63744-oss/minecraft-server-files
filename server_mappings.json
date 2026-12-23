@@ -295,6 +295,138 @@
           "creative_category": "items"
         }
       }
+    ],
+    "minecraft:ominous_trial_key": [
+      {
+        "type": "definition",
+        "model": "sky:key",
+        "bedrock_identifier": "sky:key",
+        "display_name": "Sky Key",
+        "bedrock_options": {
+          "icon": "sky.key",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:allay_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "sky:heart",
+        "bedrock_identifier": "sky:heart",
+        "display_name": "Storm Heart",
+        "bedrock_options": {
+          "icon": "sky.heart",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:zombified_piglin_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "supply:flare",
+        "bedrock_identifier": "supply:flare",
+        "display_name": "Supply Flare",
+        "bedrock_options": {
+          "icon": "supply.flare",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:iron_golem_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "frontline:flak_gun",
+        "bedrock_identifier": "frontline:flak_gun",
+        "display_name": "Anti-Air Gun",
+        "bedrock_options": {
+          "icon": "frontline.flak_gun",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:cave_spider_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "frontline:flak",
+        "bedrock_identifier": "frontline:flak",
+        "display_name": "Flak Shells",
+        "bedrock_options": {
+          "icon": "frontline.flak",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:snow_golem_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "frontline:tank",
+        "bedrock_identifier": "frontline:tank",
+        "display_name": "Tank",
+        "bedrock_options": {
+          "icon": "frontline.tank",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:spider_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "frontline:tank_shell",
+        "bedrock_identifier": "frontline:tank_shell",
+        "display_name": "Tank Shell",
+        "bedrock_options": {
+          "icon": "frontline.tank_shell",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:shulker_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "frontline:mine",
+        "bedrock_identifier": "frontline:mine",
+        "display_name": "Land Mine",
+        "bedrock_options": {
+          "icon": "frontline.mine",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:silverfish_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "frontline:detector",
+        "bedrock_identifier": "frontline:detector",
+        "display_name": "Mine Detector",
+        "bedrock_options": {
+          "icon": "frontline.detector",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:elder_guardian_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "worldboss:totem",
+        "bedrock_identifier": "worldboss:totem",
+        "display_name": "Ashen Totem",
+        "bedrock_options": {
+          "icon": "worldboss.totem",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:vindicator_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "worldboss:heart",
+        "bedrock_identifier": "worldboss:heart",
+        "display_name": "Ember Heart",
+        "bedrock_options": {
+          "icon": "worldboss.heart",
+          "creative_category": "items"
+        }
+      }
     ]
   }
 }

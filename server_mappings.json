@@ -296,6 +296,661 @@
         }
       }
     ],
+    "minecraft:skeleton_horse_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "bike:motorbike",
+        "bedrock_identifier": "bike:motorbike",
+        "display_name": "Motorbike",
+        "bedrock_options": {
+          "icon": "bike.motorbike",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:flow_banner_pattern": [
+      {
+        "type": "definition",
+        "model": "guns:pistol",
+        "bedrock_identifier": "guns:pistol",
+        "display_name": "Pistol",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.pistol",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:revolver",
+        "bedrock_identifier": "guns:revolver",
+        "display_name": "Revolver",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.revolver",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:smg",
+        "bedrock_identifier": "guns:smg",
+        "display_name": "Submachine Gun",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.smg",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:rifle",
+        "bedrock_identifier": "guns:rifle",
+        "display_name": "Assault Rifle",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.rifle",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:shotgun",
+        "bedrock_identifier": "guns:shotgun",
+        "display_name": "Pump Shotgun",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.shotgun",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:double_barrel",
+        "bedrock_identifier": "guns:double_barrel",
+        "display_name": "Double-Barrel",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.double_barrel",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:grenade_launcher",
+        "bedrock_identifier": "guns:grenade_launcher",
+        "display_name": "Grenade Launcher",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.grenade_launcher",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:machine_pistol",
+        "bedrock_identifier": "guns:machine_pistol",
+        "display_name": "Machine Pistol",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.machine_pistol",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:burst_rifle",
+        "bedrock_identifier": "guns:burst_rifle",
+        "display_name": "Burst Rifle",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.burst_rifle",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:machine_gun",
+        "bedrock_identifier": "guns:machine_gun",
+        "display_name": "Light Machine Gun",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.machine_gun",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:auto_shotgun",
+        "bedrock_identifier": "guns:auto_shotgun",
+        "display_name": "Auto Shotgun",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.auto_shotgun",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:flamethrower",
+        "bedrock_identifier": "guns:flamethrower",
+        "display_name": "Flamethrower",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.flamethrower",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:spyglass": [
+      {
+        "type": "definition",
+        "model": "guns:sniper",
+        "bedrock_identifier": "guns:sniper",
+        "display_name": "Sniper Rifle",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.sniper",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:marksman",
+        "bedrock_identifier": "guns:marksman",
+        "display_name": "Marksman Rifle",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.marksman",
+          "display_handheld": true,
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:guster_banner_pattern": [
+      {
+        "type": "definition",
+        "model": "guns:light",
+        "bedrock_identifier": "guns:light",
+        "display_name": "Light Rounds",
+        "bedrock_options": {
+          "icon": "guns.light",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:heavy",
+        "bedrock_identifier": "guns:heavy",
+        "display_name": "Heavy Rounds",
+        "bedrock_options": {
+          "icon": "guns.heavy",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:shells",
+        "bedrock_identifier": "guns:shells",
+        "display_name": "Shotgun Shells",
+        "bedrock_options": {
+          "icon": "guns.shells",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:grenade",
+        "bedrock_identifier": "guns:grenade",
+        "display_name": "Launcher Grenades",
+        "bedrock_options": {
+          "icon": "guns.grenade",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:fuel",
+        "bedrock_identifier": "guns:fuel",
+        "display_name": "Fuel",
+        "bedrock_options": {
+          "icon": "guns.fuel",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:red_dot",
+        "bedrock_identifier": "guns:red_dot",
+        "display_name": "Red Dot Sight",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.red_dot",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:long_scope",
+        "bedrock_identifier": "guns:long_scope",
+        "display_name": "Long Scope",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.long_scope",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:night_scope",
+        "bedrock_identifier": "guns:night_scope",
+        "display_name": "Night Scope",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.night_scope",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:ext_mag",
+        "bedrock_identifier": "guns:ext_mag",
+        "display_name": "Extended Magazine",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.ext_mag",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:drum_mag",
+        "bedrock_identifier": "guns:drum_mag",
+        "display_name": "Drum Magazine",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.drum_mag",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:quick_mag",
+        "bedrock_identifier": "guns:quick_mag",
+        "display_name": "Quick Magazine",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.quick_mag",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:long_barrel",
+        "bedrock_identifier": "guns:long_barrel",
+        "display_name": "Long Barrel",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.long_barrel",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:silencer",
+        "bedrock_identifier": "guns:silencer",
+        "display_name": "Silencer",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.silencer",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:compensator",
+        "bedrock_identifier": "guns:compensator",
+        "display_name": "Compensator",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.compensator",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:choke",
+        "bedrock_identifier": "guns:choke",
+        "display_name": "Choke",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.choke",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:foregrip",
+        "bedrock_identifier": "guns:foregrip",
+        "display_name": "Foregrip",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.foregrip",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:light_stock",
+        "bedrock_identifier": "guns:light_stock",
+        "display_name": "Light Stock",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.light_stock",
+          "creative_category": "items"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "guns:toolkit",
+        "bedrock_identifier": "guns:toolkit",
+        "display_name": "Gun Toolkit",
+        "components": {
+          "minecraft:consumable": {
+            "consume_seconds": 3600,
+            "animation": "none"
+          },
+          "minecraft:use_effects": {
+            "speed_multiplier": 1.0
+          }
+        },
+        "bedrock_options": {
+          "icon": "guns.toolkit",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:strider_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "moon:rocket",
+        "bedrock_identifier": "moon:rocket",
+        "display_name": "Moon Rocket",
+        "bedrock_options": {
+          "icon": "moon.rocket",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:salmon_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "moon:fuel",
+        "bedrock_identifier": "moon:fuel",
+        "display_name": "Rocket Fuel",
+        "bedrock_options": {
+          "icon": "moon.fuel",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:cod_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "moon:oxygen",
+        "bedrock_identifier": "moon:oxygen",
+        "display_name": "Oxygen Tank",
+        "bedrock_options": {
+          "icon": "moon.oxygen",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:tropical_fish_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "moon:moonstone",
+        "bedrock_identifier": "moon:moonstone",
+        "display_name": "Moonstone",
+        "bedrock_options": {
+          "icon": "moon.moonstone",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:pufferfish_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "moon:keycard",
+        "bedrock_identifier": "moon:keycard",
+        "display_name": "Station Keycard",
+        "bedrock_options": {
+          "icon": "moon.keycard",
+          "creative_category": "items"
+        }
+      }
+    ],
     "minecraft:ominous_trial_key": [
       {
         "type": "definition",

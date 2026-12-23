@@ -1,0 +1,237 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "legendary:oblivion",
+        "bedrock_identifier": "legendary:oblivion",
+        "display_name": "Oblivion",
+        "bedrock_options": {
+          "icon": "legendary.oblivion",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "legendary:bloodfang",
+        "bedrock_identifier": "legendary:bloodfang",
+        "display_name": "Bloodfang",
+        "bedrock_options": {
+          "icon": "legendary.bloodfang",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "legendary:frostbite",
+        "bedrock_identifier": "legendary:frostbite",
+        "display_name": "Frostbite",
+        "bedrock_options": {
+          "icon": "legendary.frostbite",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "legendary:worldender",
+        "bedrock_identifier": "legendary:worldender",
+        "display_name": "Worldender",
+        "bedrock_options": {
+          "icon": "legendary.worldender",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_axe": [
+      {
+        "type": "definition",
+        "model": "legendary:stormbreaker",
+        "bedrock_identifier": "legendary:stormbreaker",
+        "display_name": "Stormbreaker",
+        "bedrock_options": {
+          "icon": "legendary.stormbreaker",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_hoe": [
+      {
+        "type": "definition",
+        "model": "legendary:reaper",
+        "bedrock_identifier": "legendary:reaper",
+        "display_name": "Reaper",
+        "bedrock_options": {
+          "icon": "legendary.reaper",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:mace": [
+      {
+        "type": "definition",
+        "model": "legendary:earthshaker",
+        "bedrock_identifier": "legendary:earthshaker",
+        "display_name": "Earthshaker",
+        "bedrock_options": {
+          "icon": "legendary.earthshaker",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_helmet": [
+      {
+        "type": "definition",
+        "model": "legendary:aegis_helmet",
+        "bedrock_identifier": "legendary:aegis_helmet",
+        "display_name": "Aegis Helm",
+        "bedrock_options": {
+          "icon": "legendary.aegis_helmet",
+          "creative_category": "equipment",
+          "protection_value": 4
+        }
+      }
+    ],
+    "minecraft:netherite_chestplate": [
+      {
+        "type": "definition",
+        "model": "legendary:aegis_chestplate",
+        "bedrock_identifier": "legendary:aegis_chestplate",
+        "display_name": "Aegis Chestplate",
+        "bedrock_options": {
+          "icon": "legendary.aegis_chestplate",
+          "creative_category": "equipment",
+          "protection_value": 9
+        }
+      },
+      {
+        "type": "definition",
+        "model": "legendary:aegis_eternal",
+        "bedrock_identifier": "legendary:aegis_eternal",
+        "display_name": "Aegis Eternal",
+        "bedrock_options": {
+          "icon": "legendary.aegis_eternal",
+          "creative_category": "equipment",
+          "protection_value": 20
+        }
+      }
+    ],
+    "minecraft:netherite_leggings": [
+      {
+        "type": "definition",
+        "model": "legendary:aegis_leggings",
+        "bedrock_identifier": "legendary:aegis_leggings",
+        "display_name": "Aegis Leggings",
+        "bedrock_options": {
+          "icon": "legendary.aegis_leggings",
+          "creative_category": "equipment",
+          "protection_value": 7
+        }
+      }
+    ],
+    "minecraft:netherite_boots": [
+      {
+        "type": "definition",
+        "model": "legendary:aegis_boots",
+        "bedrock_identifier": "legendary:aegis_boots",
+        "display_name": "Aegis Boots",
+        "bedrock_options": {
+          "icon": "legendary.aegis_boots",
+          "creative_category": "equipment",
+          "protection_value": 4
+        }
+      }
+    ],
+    "minecraft:endermite_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:raw",
+        "bedrock_identifier": "warfare:raw",
+        "display_name": "Raw Uranium",
+        "bedrock_options": {
+          "icon": "warfare.raw",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:vex_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:dust",
+        "bedrock_identifier": "warfare:dust",
+        "display_name": "Uranium Dust",
+        "bedrock_options": {
+          "icon": "warfare.dust",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:zoglin_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:enriched",
+        "bedrock_identifier": "warfare:enriched",
+        "display_name": "Enriched Uranium",
+        "bedrock_options": {
+          "icon": "warfare.enriched",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:ravager_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:crusher",
+        "bedrock_identifier": "warfare:crusher",
+        "display_name": "Crusher",
+        "bedrock_options": {
+          "icon": "warfare.crusher",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:evoker_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:centrifuge",
+        "bedrock_identifier": "warfare:centrifuge",
+        "display_name": "Centrifuge",
+        "bedrock_options": {
+          "icon": "warfare.centrifuge",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:wither_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:nuke",
+        "bedrock_identifier": "warfare:nuke",
+        "display_name": "Nuke",
+        "bedrock_options": {
+          "icon": "warfare.nuke",
+          "creative_category": "items"
+        }
+      }
+    ],
+    "minecraft:happy_ghast_spawn_egg": [
+      {
+        "type": "definition",
+        "model": "warfare:plane",
+        "bedrock_identifier": "warfare:plane",
+        "display_name": "Plane",
+        "bedrock_options": {
+          "icon": "warfare.plane",
+          "creative_category": "items"
+        }
+      }
+    ]
+  }
+}
